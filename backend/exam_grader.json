@@ -1,0 +1,344 @@
+{
+  "papers": [
+    {
+      "id": "57b9b979-f28f-42ae-97a9-842cb620b827",
+      "name": "2025年综合知识试卷",
+      "exam_type": "省考",
+      "description": "2025年10月份考试",
+      "total_score": 15,
+      "duration": 120,
+      "created_at": "2026-05-13T16:39:19.2348771+08:00",
+      "updated_at": "2026-05-13T17:19:32.7004691+08:00"
+    }
+  ],
+  "questions": [
+    {
+      "id": "19ea3d2c-edb3-4122-8d73-ea61ed23305c",
+      "paper_id": "57b9b979-f28f-42ae-97a9-842cb620b827",
+      "type": "single_choice",
+      "content": "a=1,b=4,a+b=()",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "5"
+      ],
+      "answer": "D",
+      "keywords": [],
+      "score": 1,
+      "order_index": 1,
+      "analysis": "计算类型",
+      "created_at": "2026-05-13T16:40:55.297828+08:00"
+    },
+    {
+      "id": "83f042bb-9898-4378-84c9-0f1e15f311ef",
+      "paper_id": "57b9b979-f28f-42ae-97a9-842cb620b827",
+      "type": "short_answer",
+      "content": "怎么看待特朗普访华",
+      "options": null,
+      "answer": "从双边关系看：中美作为世界前两大经济体，两国元首之间的直接互动通常被视为双边关系的“风向标”。此类访问不论具体议题如何，其本身往往具有沟通立场、管控分歧、寻求合作的积极意义。  从时机看：领导人访问的成果通常取决于当时的国际大环境和两国各自的国内议程。具体到某一任总统（如特朗普）的访华，需要结合当时（如2017年）的贸易逆差、朝核问题、技术竞争等具体背景来综合评估。  媒体视角差异：中美两国媒体对此类访问的报道侧重点和评价可能存在显著差异，一方可能更关注达成的经贸大单，另一方可能更关注未解决的分歧。  如果你想了解某次具体访问（比如2017年特朗普总统对中国的国事访问）的背景、主要议题或当时达成的具体成果，我可以帮你查找公开的历史资料和事实记录。如果是想了解最新动态，建议你开启联网搜索功能，或直接查阅权威新闻媒体的实时报道。  如果你有其他编程、技术或学业方面的问题，随时可以问我。",
+      "keywords": [
+        {
+          "id": "26793ced-dc90-44df-8102-cb1167e1b89f",
+          "word": "沟通立场、管控分歧、寻求合作",
+          "weight": 5
+        },
+        {
+          "id": "0bbc9686-4e40-4216-b515-e3a61de6bf41",
+          "word": "贸易逆差、朝核问题、技术竞争",
+          "weight": 5
+        },
+        {
+          "id": "2d4740a0-dfb8-4614-8314-378e096b62c2",
+          "word": "经贸大单、问题分歧",
+          "weight": 5.1
+        }
+      ],
+      "score": 14,
+      "order_index": 2,
+      "analysis": "问答题",
+      "created_at": "2026-05-13T16:50:35.3377561+08:00"
+    }
+  ],
+  "keywords": [
+    {
+      "id": "1a072bdb-2c98-4ea8-aa72-7cd844bbd89c",
+      "question_id": "83f042bb-9898-4378-84c9-0f1e15f311ef",
+      "word": "沟通立场、管控分歧、寻求合作",
+      "weight": 3
+    },
+    {
+      "id": "eadaebc5-e63c-4c0c-8e0c-ae47dce93b34",
+      "question_id": "83f042bb-9898-4378-84c9-0f1e15f311ef",
+      "word": "贸易逆差、朝核问题、技术竞争",
+      "weight": 5
+    },
+    {
+      "id": "1232955b-a3c3-43ab-9644-c18e2ceb26c3",
+      "question_id": "83f042bb-9898-4378-84c9-0f1e15f311ef",
+      "word": "经贸大单、问题分歧",
+      "weight": 6
+    }
+  ],
+  "exam_sessions": [
+    {
+      "id": "cb836a6f-af7f-49da-8d83-9e9f00057a2a",
+      "paper_id": "57b9b979-f28f-42ae-97a9-842cb620b827",
+      "paper_name": "",
+      "student_name": "lirunze",
+      "student_id": "20251001",
+      "total_score": 0,
+      "status": "completed",
+      "start_time": "2026-05-13T16:41:34.1402812+08:00",
+      "end_time": "2026-05-13T16:41:40.2826521+08:00",
+      "created_at": "2026-05-13T16:41:34.1402812+08:00"
+    },
+    {
+      "id": "25df53da-efb3-4b5c-8d41-234de03f0eaf",
+      "paper_id": "57b9b979-f28f-42ae-97a9-842cb620b827",
+      "paper_name": "",
+      "student_name": "lirunze",
+      "student_id": "20251001",
+      "total_score": 5,
+      "status": "completed",
+      "start_time": "2026-05-13T16:51:02.9831658+08:00",
+      "end_time": "2026-05-13T16:51:19.8254555+08:00",
+      "created_at": "2026-05-13T16:51:02.9831658+08:00"
+    },
+    {
+      "id": "ac777d18-f4cb-4dff-918d-f98e7add80ae",
+      "paper_id": "57b9b979-f28f-42ae-97a9-842cb620b827",
+      "paper_name": "",
+      "student_name": "lirunze",
+      "student_id": "20251001",
+      "total_score": 6,
+      "status": "completed",
+      "start_time": "2026-05-13T16:52:28.6835674+08:00",
+      "end_time": "2026-05-13T16:52:34.9156982+08:00",
+      "created_at": "2026-05-13T16:52:28.6835674+08:00"
+    },
+    {
+      "id": "6d0fccc3-4ed3-4716-a312-dc8f1669b953",
+      "paper_id": "57b9b979-f28f-42ae-97a9-842cb620b827",
+      "paper_name": "",
+      "student_name": "lirunze",
+      "student_id": "20251001",
+      "total_score": 1,
+      "status": "completed",
+      "start_time": "2026-05-13T16:53:33.1513187+08:00",
+      "end_time": "2026-05-13T16:54:41.3276481+08:00",
+      "created_at": "2026-05-13T16:53:33.1513187+08:00"
+    },
+    {
+      "id": "8461ec51-322b-4448-8e8c-a883c0cd7131",
+      "paper_id": "57b9b979-f28f-42ae-97a9-842cb620b827",
+      "paper_name": "",
+      "student_name": "lirunze",
+      "student_id": "20251001",
+      "total_score": 6,
+      "status": "completed",
+      "start_time": "2026-05-13T17:19:59.4570583+08:00",
+      "end_time": "2026-05-13T17:20:40.160231+08:00",
+      "created_at": "2026-05-13T17:19:59.4570583+08:00"
+    }
+  ],
+  "answers": [
+    {
+      "id": "10cd7d58-1d74-48cf-a454-896a89d1562f",
+      "session_id": "cb836a6f-af7f-49da-8d83-9e9f00057a2a",
+      "question_id": "19ea3d2c-edb3-4122-8d73-ea61ed23305c",
+      "question_type": "single_choice",
+      "question_content": "a=1,b=4,a+b=()",
+      "student_answer": "C",
+      "standard_answer": "5",
+      "score": 0,
+      "max_score": 1,
+      "is_correct": false,
+      "graded_at": "2026-05-13T16:41:40.2784363+08:00"
+    },
+    {
+      "id": "7ba3a2cc-f7af-4540-a0e0-383d4339ef05",
+      "session_id": "25df53da-efb3-4b5c-8d41-234de03f0eaf",
+      "question_id": "19ea3d2c-edb3-4122-8d73-ea61ed23305c",
+      "question_type": "single_choice",
+      "question_content": "a=1,b=4,a+b=()",
+      "student_answer": "D",
+      "standard_answer": "5",
+      "score": 0,
+      "max_score": 1,
+      "is_correct": false,
+      "graded_at": "2026-05-13T16:51:19.8122112+08:00"
+    },
+    {
+      "id": "31d6f0ab-9e46-471a-9a87-66affba3ee8d",
+      "session_id": "25df53da-efb3-4b5c-8d41-234de03f0eaf",
+      "question_id": "83f042bb-9898-4378-84c9-0f1e15f311ef",
+      "question_type": "short_answer",
+      "question_content": "怎么看待特朗普访华",
+      "student_answer": "从双边关系看：中美作为世界前两大经济体，两国元首之间的直接互动通常被视为双边关系的“风向标”。此类访问不论具体议题如何，其本身往往具有沟通立场、管控分歧、寻求合作的积极意义。",
+      "standard_answer": "从双边关系看：中美作为世界前两大经济体，两国元首之间的直接互动通常被视为双边关系的“风向标”。此类访问不论具体议题如何，其本身往往具有沟通立场、管控分歧、寻求合作的积极意义。  从时机看：领导人访问的成果通常取决于当时的国际大环境和两国各自的国内议程。具体到某一任总统（如特朗普）的访华，需要结合当时（如2017年）的贸易逆差、朝核问题、技术竞争等具体背景来综合评估。  媒体视角差异：中美两国媒体对此类访问的报道侧重点和评价可能存在显著差异，一方可能更关注达成的经贸大单，另一方可能更关注未解决的分歧。  如果你想了解某次具体访问（比如2017年特朗普总统对中国的国事访问）的背景、主要议题或当时达成的具体成果，我可以帮你查找公开的历史资料和事实记录。如果是想了解最新动态，建议你开启联网搜索功能，或直接查阅权威新闻媒体的实时报道。  如果你有其他编程、技术或学业方面的问题，随时可以问我。",
+      "score": 5,
+      "max_score": 15,
+      "is_correct": null,
+      "keyword_matches": [
+        {
+          "keyword": "沟通立场、管控分歧、寻求合作",
+          "weight": 5,
+          "matched": true,
+          "score": 4.966887417218543
+        },
+        {
+          "keyword": "贸易逆差、朝核问题、技术竞争",
+          "weight": 5,
+          "matched": false,
+          "score": 0
+        },
+        {
+          "keyword": "经贸大单、问题分歧",
+          "weight": 5.1,
+          "matched": false,
+          "score": 0
+        }
+      ],
+      "graded_at": "2026-05-13T16:51:19.8122112+08:00"
+    },
+    {
+      "id": "8847ab14-d962-4150-a6d7-2c17bb9312b5",
+      "session_id": "ac777d18-f4cb-4dff-918d-f98e7add80ae",
+      "question_id": "19ea3d2c-edb3-4122-8d73-ea61ed23305c",
+      "question_type": "single_choice",
+      "question_content": "a=1,b=4,a+b=()",
+      "student_answer": "D",
+      "standard_answer": "D",
+      "score": 1,
+      "max_score": 1,
+      "is_correct": true,
+      "graded_at": "2026-05-13T16:52:34.9110056+08:00"
+    },
+    {
+      "id": "4e856d9e-51ae-40d4-b2c1-0e638d741e74",
+      "session_id": "ac777d18-f4cb-4dff-918d-f98e7add80ae",
+      "question_id": "83f042bb-9898-4378-84c9-0f1e15f311ef",
+      "question_type": "short_answer",
+      "question_content": "怎么看待特朗普访华",
+      "student_answer": "从双边关系看：中美作为世界前两大经济体，两国元首之间的直接互动通常被视为双边关系的“风向标”。此类访问不论具体议题如何，其本身往往具有沟通立场、管控分歧、寻求合作的积极意义。",
+      "standard_answer": "从双边关系看：中美作为世界前两大经济体，两国元首之间的直接互动通常被视为双边关系的“风向标”。此类访问不论具体议题如何，其本身往往具有沟通立场、管控分歧、寻求合作的积极意义。  从时机看：领导人访问的成果通常取决于当时的国际大环境和两国各自的国内议程。具体到某一任总统（如特朗普）的访华，需要结合当时（如2017年）的贸易逆差、朝核问题、技术竞争等具体背景来综合评估。  媒体视角差异：中美两国媒体对此类访问的报道侧重点和评价可能存在显著差异，一方可能更关注达成的经贸大单，另一方可能更关注未解决的分歧。  如果你想了解某次具体访问（比如2017年特朗普总统对中国的国事访问）的背景、主要议题或当时达成的具体成果，我可以帮你查找公开的历史资料和事实记录。如果是想了解最新动态，建议你开启联网搜索功能，或直接查阅权威新闻媒体的实时报道。  如果你有其他编程、技术或学业方面的问题，随时可以问我。",
+      "score": 5,
+      "max_score": 15,
+      "is_correct": null,
+      "keyword_matches": [
+        {
+          "keyword": "沟通立场、管控分歧、寻求合作",
+          "weight": 5,
+          "matched": true,
+          "score": 4.966887417218543
+        },
+        {
+          "keyword": "贸易逆差、朝核问题、技术竞争",
+          "weight": 5,
+          "matched": false,
+          "score": 0
+        },
+        {
+          "keyword": "经贸大单、问题分歧",
+          "weight": 5.1,
+          "matched": false,
+          "score": 0
+        }
+      ],
+      "graded_at": "2026-05-13T16:52:34.9110056+08:00"
+    },
+    {
+      "id": "3815346e-a019-4420-bb9d-ac64283e51ae",
+      "session_id": "6d0fccc3-4ed3-4716-a312-dc8f1669b953",
+      "question_id": "19ea3d2c-edb3-4122-8d73-ea61ed23305c",
+      "question_type": "single_choice",
+      "question_content": "a=1,b=4,a+b=()",
+      "student_answer": "D",
+      "standard_answer": "D",
+      "score": 1,
+      "max_score": 1,
+      "is_correct": true,
+      "graded_at": "2026-05-13T16:54:41.3212731+08:00"
+    },
+    {
+      "id": "72070b47-06b6-40fe-92f1-5fd84881cc28",
+      "session_id": "6d0fccc3-4ed3-4716-a312-dc8f1669b953",
+      "question_id": "83f042bb-9898-4378-84c9-0f1e15f311ef",
+      "question_type": "short_answer",
+      "question_content": "怎么看待特朗普访华",
+      "student_answer": "本身往往具有沟通的立场、如何管控分歧、怎么寻求双方合作的积极意义",
+      "standard_answer": "从双边关系看：中美作为世界前两大经济体，两国元首之间的直接互动通常被视为双边关系的“风向标”。此类访问不论具体议题如何，其本身往往具有沟通立场、管控分歧、寻求合作的积极意义。  从时机看：领导人访问的成果通常取决于当时的国际大环境和两国各自的国内议程。具体到某一任总统（如特朗普）的访华，需要结合当时（如2017年）的贸易逆差、朝核问题、技术竞争等具体背景来综合评估。  媒体视角差异：中美两国媒体对此类访问的报道侧重点和评价可能存在显著差异，一方可能更关注达成的经贸大单，另一方可能更关注未解决的分歧。  如果你想了解某次具体访问（比如2017年特朗普总统对中国的国事访问）的背景、主要议题或当时达成的具体成果，我可以帮你查找公开的历史资料和事实记录。如果是想了解最新动态，建议你开启联网搜索功能，或直接查阅权威新闻媒体的实时报道。  如果你有其他编程、技术或学业方面的问题，随时可以问我。",
+      "score": 0,
+      "max_score": 15,
+      "is_correct": null,
+      "keyword_matches": [
+        {
+          "keyword": "沟通立场、管控分歧、寻求合作",
+          "weight": 5,
+          "matched": false,
+          "score": 0
+        },
+        {
+          "keyword": "贸易逆差、朝核问题、技术竞争",
+          "weight": 5,
+          "matched": false,
+          "score": 0
+        },
+        {
+          "keyword": "经贸大单、问题分歧",
+          "weight": 5.1,
+          "matched": false,
+          "score": 0
+        }
+      ],
+      "graded_at": "2026-05-13T16:54:41.3212731+08:00"
+    },
+    {
+      "id": "9b6ad643-67c3-4c6a-8cb3-98a3f21d1b97",
+      "session_id": "8461ec51-322b-4448-8e8c-a883c0cd7131",
+      "question_id": "19ea3d2c-edb3-4122-8d73-ea61ed23305c",
+      "question_type": "single_choice",
+      "question_content": "a=1,b=4,a+b=()",
+      "student_answer": "D",
+      "standard_answer": "D",
+      "score": 1,
+      "max_score": 1,
+      "is_correct": true,
+      "graded_at": "2026-05-13T17:20:40.1418108+08:00"
+    },
+    {
+      "id": "7f725e36-9821-4731-ad89-4365a7843e51",
+      "session_id": "8461ec51-322b-4448-8e8c-a883c0cd7131",
+      "question_id": "83f042bb-9898-4378-84c9-0f1e15f311ef",
+      "question_type": "short_answer",
+      "question_content": "怎么看待特朗普访华",
+      "student_answer": "从双边关系看：中美作为世界前两大经济体，两国元首之间的直接互动通常被视为双边关系的“风向标”。此类访问不论具体议题如何，其本身往往具有沟通的立场、管控的分歧、寻求的合作的积极意义。\n\n从时机看：领导人访问的成果通常取决于当时的国际大环境和两国各自的国内议程。具体到某一任总统（如特朗普）的访华，需要结合当时（如2017年）的贸易逆差、朝核问题、技术竞争等具体背景来综合评估。",
+      "standard_answer": "从双边关系看：中美作为世界前两大经济体，两国元首之间的直接互动通常被视为双边关系的“风向标”。此类访问不论具体议题如何，其本身往往具有沟通立场、管控分歧、寻求合作的积极意义。  从时机看：领导人访问的成果通常取决于当时的国际大环境和两国各自的国内议程。具体到某一任总统（如特朗普）的访华，需要结合当时（如2017年）的贸易逆差、朝核问题、技术竞争等具体背景来综合评估。  媒体视角差异：中美两国媒体对此类访问的报道侧重点和评价可能存在显著差异，一方可能更关注达成的经贸大单，另一方可能更关注未解决的分歧。  如果你想了解某次具体访问（比如2017年特朗普总统对中国的国事访问）的背景、主要议题或当时达成的具体成果，我可以帮你查找公开的历史资料和事实记录。如果是想了解最新动态，建议你开启联网搜索功能，或直接查阅权威新闻媒体的实时报道。  如果你有其他编程、技术或学业方面的问题，随时可以问我。",
+      "score": 5,
+      "max_score": 14,
+      "is_correct": null,
+      "keyword_matches": [
+        {
+          "keyword": "沟通立场、管控分歧、寻求合作",
+          "weight": 3,
+          "matched": false,
+          "score": 0
+        },
+        {
+          "keyword": "贸易逆差、朝核问题、技术竞争",
+          "weight": 5,
+          "matched": true,
+          "score": 5
+        },
+        {
+          "keyword": "经贸大单、问题分歧",
+          "weight": 6,
+          "matched": false,
+          "score": 0
+        }
+      ],
+      "graded_at": "2026-05-13T17:20:40.1418108+08:00"
+    }
+  ]
+}
